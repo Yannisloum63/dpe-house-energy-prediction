@@ -6,3 +6,6 @@ __pycache__/
 .venv/
 # raw full exports are too large for GitHub, only the sample is versioned
 data/raw/
+# modules téléchargés par le notebook à chaque exécution
+prepare_data_shared.py
+inspect_outliers_shared.py
