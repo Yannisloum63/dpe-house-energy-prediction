@@ -65,6 +65,10 @@ tests/                      tests des scripts (python -m unittest discover -s te
 requirements.txt            bibliothèques Python nécessaires
 ```
 
+## Présentation
+
+[Slides de soutenance](https://docs.google.com/presentation/d/1ugluI0EDMYisM1GfDSaZXPWNe0UTDOh19wzQB7t3W1s/edit) — version partagée à compléter.
+
 ## Planning
 
 [Planning et répartition des tâches](https://docs.google.com/spreadsheets/d/1p3WM9Ru5RT2jJuyxUvpzaOwex7UnbAlDauQU4YWrPl0/edit).
